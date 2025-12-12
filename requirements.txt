@@ -1,0 +1,14 @@
+flask
+flask-cors
+python-dotenv
+yfinance
+requests
+numpy
+pandas
+scikit-learn
+tensorflow>=2.10
+sqlalchemy
+alpaca-trade-api
+transformers
+torch
+ta
